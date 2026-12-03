@@ -1,9 +1,9 @@
 // 自動生成ファイル（scripts/update_auto.py）。手で編集しないでください。
 window.AUTO = {
  "sources": {
-  "kikenbutsu": "2026-12-01",
-  "shoubou": "2026-12-01",
-  "toeic": "2026-12-01"
+  "kikenbutsu": "2026-12-04",
+  "shoubou": "2026-12-04",
+  "toeic": "2026-12-04"
  },
  "kikenbutsu": [
   {
@@ -62,7 +62,7 @@ window.AUTO = {
     "2026-11-28"
    ],
    "detail": "",
-   "announce": "2026-12-16",
+   "announce": "2026-12-08",
    "parts": [
     "甲",
     "乙1",
@@ -87,7 +87,7 @@ window.AUTO = {
     "2026-11-28"
    ],
    "detail": "",
-   "announce": "2026-12-17",
+   "announce": "2026-12-09",
    "parts": [
     "甲",
     "乙1",
@@ -4690,7 +4690,7 @@ window.AUTO = {
    ]
   }
  ],
- "updated": "2026-12-01",
+ "updated": "2026-12-04",
  "toeic": [
   {
    "id": "2026-10-25",
